@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>摇骰盅 · Dice Cup</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="app-header">
+      <h1>🎲 摇骰盅</h1>
+      <p class="subtitle">选好骰子数量，摇一摇，再揭盅见分晓</p>
+    </header>
+
+    <section class="dice-count" aria-label="骰子数量选择">
+      <span class="label">数量：</span>
+      <div class="count-controls">
+        <button id="minusBtn" class="step-btn" type="button" aria-label="减少骰子" aria-controls="countDisplay">−</button>
+        <span id="countDisplay" class="count-value" aria-live="polite">1</span>
+        <button id="plusBtn" class="step-btn" type="button" aria-label="增加骰子" aria-controls="countDisplay">＋</button>
+      </div>
+    </section>
+
+    <section class="cup-stage" id="cupStage" aria-label="骰盅区域">
+      <div class="table">
+        <div class="dice-tray" id="diceTray" aria-hidden="true"></div>
+      </div>
+
+      <div class="cup" id="cup" aria-hidden="true">
+        <div class="cup-body"></div>
+        <div class="cup-lid">
+          <span class="cup-knob"></span>
+        </div>
+      </div>
+    </section>
+
+    <div class="result-panel" id="resultPanel">
+      <span class="result-label">本局总和</span>
+      <span id="totalDisplay" class="result-total">—</span>
+    </div>
+
+    <button id="rollBtn" class="roll-btn" type="button">摇骰盅</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
